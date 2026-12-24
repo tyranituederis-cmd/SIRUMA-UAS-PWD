@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Ilustrasi Ruang Teori Aurelia">
+  <defs>
+    <linearGradient id="tSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E7"/>
+      <stop offset="55%" stop-color="#EFE7D8"/>
+      <stop offset="100%" stop-color="#DCE4D7"/>
+    </linearGradient>
+    <linearGradient id="tBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F6E6C6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C7A97C"/>
+      <stop offset="100%" stop-color="#8F734D"/>
+    </linearGradient>
+    <linearGradient id="tLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9CAD88"/>
+      <stop offset="100%" stop-color="#5E7250"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#tSky)"/>
+  <!-- Classical interior back wall -->
+  <rect x="0" y="0" width="600" height="252" fill="#F2ECE0" opacity="0.65"/>
+  <!-- Tall arched colonnade windows showing sunlit sky -->
+  <g>
+    <path d="M76,248 L76,112 A54,54 0 0,1 184,112 L184,248 Z" fill="#FCF9F2" stroke="#D4C6B0" stroke-width="4"/>
+    <path d="M246,248 L246,104 A54,54 0 0,1 354,104 L354,248 Z" fill="#FCF9F2" stroke="#D4C6B0" stroke-width="4"/>
+    <path d="M416,248 L416,112 A54,54 0 0,1 524,112 L524,248 Z" fill="#FCF9F2" stroke="#D4C6B0" stroke-width="4"/>
+    <!-- Distant foliage outside windows -->
+    <circle cx="122" cy="195" r="46" fill="#B8C8AB" opacity="0.52"/>
+    <circle cx="300" cy="182" r="56" fill="#A8BA9B" opacity="0.52"/>
+    <circle cx="478" cy="198" r="48" fill="#B8C8AB" opacity="0.52"/>
+    <!-- Window mullions -->
+    <g stroke="#DFD3BF" stroke-width="2">
+      <line x1="130" y1="58" x2="130" y2="248"/>
+      <line x1="76" y1="158" x2="184" y2="158"/>
+      <line x1="300" y1="50" x2="300" y2="248"/>
+      <line x1="246" y1="152" x2="354" y2="152"/>
+      <line x1="470" y1="58" x2="470" y2="248"/>
+      <line x1="416" y1="158" x2="524" y2="158"/>
+    </g>
+  </g>
+  <!-- Warm marble floor -->
+  <polygon points="0,248 600,248 600,360 0,360" fill="#E8DFCF"/>
+  <g stroke="#D9CDBA" stroke-width="1" opacity="0.65">
+    <line x1="120" y1="248" x2="20" y2="360"/>
+    <line x1="240" y1="248" x2="205" y2="360"/>
+    <line x1="360" y1="248" x2="395" y2="360"/>
+    <line x1="480" y1="248" x2="580" y2="360"/>
+    <line x1="0" y1="292" x2="600" y2="292"/>
+  </g>
+  <!-- Diagonal morning light beams -->
+  <polygon points="88,76 176,76 340,360 155,360" fill="url(#tBeam)"/>
+  <polygon points="256,64 346,64 525,360 325,360" fill="url(#tBeam)"/>
+  <!-- Classical limestone columns -->
+  <g fill="#EBE3D4" stroke="#D1C2AB" stroke-width="1">
+    <rect x="200" y="34" width="28" height="222"/>
+    <rect x="193" y="28" width="42" height="10" rx="2"/>
+    <rect x="193" y="248" width="42" height="10" rx="2"/>
+    <rect x="372" y="34" width="28" height="222"/>
+    <rect x="365" y="28" width="42" height="10" rx="2"/>
+    <rect x="365" y="248" width="42" height="10" rx="2"/>
+  </g>
+  <!-- Lecture wooden desks & open codices -->
+  <g>
+    <rect x="82" y="266" width="124" height="12" rx="3" fill="url(#tWood)"/>
+    <rect x="92" y="278" width="8" height="44" fill="#7C6342"/>
+    <rect x="186" y="278" width="8" height="44" fill="#7C6342"/>
+    <!-- Open book -->
+    <path d="M126,266 Q142,258 148,266 Q154,258 170,266 Z" fill="#FFFDF8" stroke="#C5B69C"/>
+
+    <rect x="238" y="266" width="124" height="12" rx="3" fill="url(#tWood)"/>
+    <rect x="248" y="278" width="8" height="44" fill="#7C6342"/>
+    <rect x="342" y="278" width="8" height="44" fill="#7C6342"/>
+    <path d="M278,266 Q294,257 300,266 Q306,257 322,266 Z" fill="#FFFDF8" stroke="#C5B69C"/>
+
+    <rect x="394" y="266" width="124" height="12" rx="3" fill="url(#tWood)"/>
+    <rect x="404" y="278" width="8" height="44" fill="#7C6342"/>
+    <rect x="498" y="278" width="8" height="44" fill="#7C6342"/>
+  </g>
+  <!-- Hanging brass lantern / pendant light -->
+  <g stroke="#B39053" stroke-width="1.5">
+    <line x1="300" y1="0" x2="300" y2="54"/>
+    <circle cx="300" cy="60" r="9" fill="#F8E7BF"/>
+  </g>
+  <!-- Botanical foreground frame -->
+  <g opacity="0.82">
+    <path d="M0,18 Q58,56 76,120" fill="none" stroke="#7A6B56" stroke-width="2"/>
+    <ellipse cx="38" cy="48" rx="14" ry="6" transform="rotate(35 38 48)" fill="url(#tLeaf)"/>
+    <ellipse cx="64" cy="86" rx="12" ry="5" transform="rotate(52 64 86)" fill="url(#tLeaf)"/>
+    <path d="M600,22 Q548,62 528,116" fill="none" stroke="#7A6B56" stroke-width="2"/>
+    <ellipse cx="564" cy="54" rx="14" ry="6" transform="rotate(-38 564 54)" fill="url(#tLeaf)"/>
+  </g>
+  <!-- Gentle golden motes -->
+  <g fill="#C9AB70" opacity="0.65">
+    <circle cx="172" cy="148" r="2.2"/>
+    <circle cx="290" cy="128" r="2.5"/>
+    <circle cx="332" cy="196" r="1.8"/>
+    <circle cx="445" cy="154" r="2"/>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Ilustrasi Laboratorium Komputasi Cendekia">
+  <defs>
+    <linearGradient id="lBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2F6"/>
+      <stop offset="55%" stop-color="#DFE8F0"/>
+      <stop offset="100%" stop-color="#FAF7F2"/>
+    </linearGradient>
+    <radialGradient id="lGlow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#D7E6F4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#53728F"/>
+      <stop offset="100%" stop-color="#36526A"/>
+    </linearGradient>
+    <linearGradient id="lDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DFD7C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#lBg)"/>
+  <ellipse cx="300" cy="136" rx="280" ry="180" fill="url(#lGlow)"/>
+  <!-- Glass dome ribs -->
+  <g fill="none" stroke="#C5D2DF" stroke-width="2">
+    <path d="M55,252 A245,195 0 0,1 545,252"/>
+    <path d="M125,252 A175,180 0 0,1 475,252"/>
+    <path d="M210,252 A90,170 0 0,1 390,252"/>
+    <line x1="300" y1="56" x2="300" y2="252"/>
+    <line x1="112" y1="148" x2="488" y2="148"/>
+  </g>
+  <!-- Golden brass astrolabe emblem suspended under dome -->
+  <g transform="translate(300,126)" fill="none" stroke="#B39053" stroke-width="1.6">
+    <circle cx="0" cy="0" r="46" opacity="0.8"/>
+    <ellipse cx="0" cy="0" rx="46" ry="16" transform="rotate(-24)"/>
+    <ellipse cx="0" cy="0" rx="46" ry="16" transform="rotate(32)"/>
+    <circle cx="0" cy="0" r="9" fill="#F2DEC0" stroke="#B39053"/>
+    <line x1="0" y1="-72" x2="0" y2="-46"/>
+    <path d="M0,-22 L3,-6 L18,0 L3,6 L0,22 L-3,6 L-18,0 L-3,-6 Z" fill="#C9AB70" opacity="0.48"/>
+  </g>
+  <!-- Distant alpine sky peaks through glass -->
+  <path d="M56,252 L145,194 L212,226 L300,176 L385,222 L462,188 L544,252 Z" fill="#CEDAE6" opacity="0.65"/>
+  <!-- Marble floor -->
+  <rect x="0" y="252" width="600" height="108" fill="#EAE4D9"/>
+  <g stroke="#D9D0C1" stroke-width="1">
+    <line x1="0" y1="292" x2="600" y2="292"/>
+    <line x1="140" y1="252" x2="65" y2="360"/>
+    <line x1="300" y1="252" x2="300" y2="360"/>
+    <line x1="460" y1="252" x2="535" y2="360"/>
+  </g>
+  <!-- Three sleek minimalist computing stations -->
+  <g>
+    <!-- Station left -->
+    <rect x="64" y="276" width="136" height="14" rx="4" fill="url(#lDesk)" stroke="#CBC0AE"/>
+    <rect x="86" y="218" width="88" height="52" rx="5" fill="#FFFFFF" stroke="#B39053" stroke-width="1.5"/>
+    <rect x="92" y="224" width="76" height="40" rx="2" fill="url(#lScreen)"/>
+    <line x1="100" y1="236" x2="146" y2="236" stroke="#D9E6F2" stroke-width="2" stroke-linecap="round"/>
+    <line x1="100" y1="245" x2="132" y2="245" stroke="#C9AB70" stroke-width="2" stroke-linecap="round"/>
+    <line x1="100" y1="254" x2="154" y2="254" stroke="#B8CDE0" stroke-width="2" stroke-linecap="round"/>
+    <rect x="122" y="270" width="16" height="6" fill="#C9C0B0"/>
+
+    <!-- Station center -->
+    <rect x="232" y="268" width="136" height="14" rx="4" fill="url(#lDesk)" stroke="#CBC0AE"/>
+    <rect x="254" y="206" width="92" height="56" rx="5" fill="#FFFFFF" stroke="#B39053" stroke-width="1.6"/>
+    <rect x="260" y="212" width="80" height="44" rx="2" fill="url(#lScreen)"/>
+    <circle cx="300" cy="234" r="12" fill="none" stroke="#C9AB70" stroke-width="1.6"/>
+    <path d="M294,234 L298,238 L307,229" fill="none" stroke="#E8F1F8" stroke-width="2" stroke-linecap="round"/>
+    <rect x="292" y="262" width="16" height="6" fill="#C9C0B0"/>
+
+    <!-- Station right -->
+    <rect x="400" y="276" width="136" height="14" rx="4" fill="url(#lDesk)" stroke="#CBC0AE"/>
+    <rect x="424" y="218" width="88" height="52" rx="5" fill="#FFFFFF" stroke="#B39053" stroke-width="1.5"/>
+    <rect x="430" y="224" width="76" height="40" rx="2" fill="url(#lScreen)"/>
+    <rect x="442" y="246" width="10" height="12" fill="#9BBAD6"/>
+    <rect x="458" y="238" width="10" height="20" fill="#C9AB70"/>
+    <rect x="474" y="232" width="10" height="26" fill="#D9E6F2"/>
+    <rect x="460" y="270" width="16" height="6" fill="#C9C0B0"/>
+  </g>
+  <!-- Sparkles -->
+  <g fill="#C9AB70" opacity="0.75">
+    <path d="M138,108 L140,115 L147,117 L140,119 L138,126 L136,119 L129,117 L136,115 Z"/>
+    <path d="M462,96 L464,102 L470,104 L464,106 L462,112 L460,106 L454,104 L460,102 Z"/>
+  </g>
+</svg>

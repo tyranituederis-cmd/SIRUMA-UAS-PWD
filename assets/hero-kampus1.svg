@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" role="img" aria-label="Ilustrasi Aula Akademia di pagi berkabut">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="48%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#E5EBF2"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="68%" cy="32%" r="38%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#F4DFC8" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#EFE6D8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9F0" stop-opacity="0.96"/>
+      <stop offset="68%" stop-color="#EED7BD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E9D1B6" stop-opacity="0.1"/>
+    </radialGradient>
+    <linearGradient id="mistBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0"/>
+      <stop offset="76%" stop-color="#FAF7F2" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="mistLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.95"/>
+      <stop offset="16%" stop-color="#FAF7F2" stop-opacity="0.45"/>
+      <stop offset="40%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mountFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C2CFDC" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#EBF0F4" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="mountMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B0BCC9" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#EDF0F3" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="cliffGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CFC5B7"/>
+      <stop offset="45%" stop-color="#9A9184"/>
+      <stop offset="100%" stop-color="#6F6962"/>
+    </linearGradient>
+    <linearGradient id="cliffShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E766B"/>
+      <stop offset="100%" stop-color="#58534E"/>
+    </linearGradient>
+    <linearGradient id="towerLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="56%" stop-color="#EAE0D2"/>
+      <stop offset="100%" stop-color="#C1B5A5"/>
+    </linearGradient>
+    <linearGradient id="roofSlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#879AAF"/>
+      <stop offset="52%" stop-color="#687889"/>
+      <stop offset="100%" stop-color="#4D5A68"/>
+    </linearGradient>
+    <linearGradient id="waterfallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#DCE8F0" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="foliage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#889672"/>
+      <stop offset="100%" stop-color="#526043"/>
+    </linearGradient>
+    <linearGradient id="goldRay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7C98F" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cloakGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="52%" stop-color="#DCD0BC"/>
+      <stop offset="100%" stop-color="#AEA08B"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="920" height="620" fill="url(#skyGrad)"/>
+  <ellipse cx="645" cy="205" rx="345" ry="265" fill="url(#sunGlow)"/>
+  <circle cx="632" cy="186" r="122" fill="url(#sunOrb)"/>
+
+  <g opacity="0.55">
+    <polygon points="555,55 660,38 480,520 350,520" fill="url(#goldRay)"/>
+    <polygon points="690,80 785,68 665,520 550,520" fill="url(#goldRay)"/>
+  </g>
+
+  <path d="M180,435 L285,332 L365,375 L465,280 L555,345 L640,305 L755,380 L880,315 L920,340 L920,560 L180,560 Z" fill="url(#mountFar)"/>
+  <path d="M230,455 L345,358 L415,392 L505,332 L585,382 L680,322 L805,405 L920,345 L920,580 L230,580 Z" fill="url(#mountMid)" opacity="0.72"/>
+
+  <g fill="#FFFFFF" opacity="0.6" filter="url(#softBlur)">
+    <ellipse cx="520" cy="278" rx="125" ry="24"/>
+    <ellipse cx="765" cy="242" rx="108" ry="22"/>
+    <ellipse cx="420" cy="368" rx="102" ry="20"/>
+    <ellipse cx="835" cy="342" rx="95" ry="22"/>
+  </g>
+
+  <path d="M475,462 Q525,380 590,345 L655,318 L780,312 L890,328 L920,355 L920,595 L435,595 Z" fill="url(#cliffGrad)"/>
+  <path d="M510,485 Q545,425 575,372 L630,362 L610,480 Z" fill="url(#cliffShadow)" opacity="0.58"/>
+  <path d="M685,365 L765,340 L840,382 L880,490 L715,530 L675,445 Z" fill="url(#cliffShadow)" opacity="0.45"/>
+  <path d="M495,438 Q560,395 628,370 L660,360 L645,418 Q585,430 515,468 Z" fill="#7D8C6D" opacity="0.78"/>
+  <path d="M745,332 Q805,318 875,338 L868,365 Q800,355 752,360 Z" fill="#728262" opacity="0.78"/>
+
+  <path d="M622,340 Q636,340 644,344 L658,520 Q634,536 604,524 Z" fill="url(#waterfallGrad)"/>
+  <path d="M628,342 L637,515" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.85"/>
+  <path d="M636,345 L649,508" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.65"/>
+  <path d="M666,356 Q675,356 680,360 L692,486 Q676,496 660,488 Z" fill="url(#waterfallGrad)" opacity="0.78"/>
+  <ellipse cx="634" cy="516" rx="68" ry="26" fill="#FFFFFF" opacity="0.72" filter="url(#softBlur)"/>
+
+  <g fill="#E4DBCE" stroke="#AEA190" stroke-width="0.9">
+    <path d="M448,378 L585,336 L585,375 L566,378 Q561,352 544,358 Q529,363 526,387 L508,390 Q504,366 488,372 Q474,376 471,398 L448,402 Z"/>
+    <line x1="448" y1="378" x2="585" y2="336" stroke="#BFAEA0" stroke-width="2"/>
+  </g>
+
+  <g>
+    <rect x="536" y="256" width="24" height="82" fill="url(#towerLight)"/>
+    <polygon points="532,258 548,204 564,258" fill="url(#roofSlate)"/>
+    <line x1="548" y1="192" x2="548" y2="206" stroke="#B39053" stroke-width="1.6"/>
+    <path d="M548,193 L560,197 L548,201 Z" fill="#C9AB70"/>
+    <rect x="545" y="274" width="6" height="14" rx="3" fill="#63707C" opacity="0.78"/>
+  </g>
+
+  <g>
+    <rect x="585" y="268" width="90" height="72" fill="url(#towerLight)"/>
+    <polygon points="580,268 630,242 680,268" fill="url(#roofSlate)"/>
+    <g fill="#6E7C88" opacity="0.72">
+      <rect x="598" y="286" width="8" height="22" rx="4"/>
+      <rect x="614" y="286" width="8" height="22" rx="4"/>
+      <rect x="630" y="286" width="8" height="22" rx="4"/>
+      <rect x="646" y="286" width="8" height="22" rx="4"/>
+    </g>
+    <rect x="596" y="315" width="64" height="3" fill="#CBB898"/>
+  </g>
+
+  <g>
+    <rect x="676" y="182" width="44" height="148" fill="url(#towerLight)"/>
+    <rect x="670" y="214" width="56" height="6" fill="#D5C8B5"/>
+    <rect x="672" y="256" width="52" height="5" fill="#D5C8B5"/>
+    <polygon points="670,214 676,174 683,214" fill="url(#roofSlate)"/>
+    <polygon points="713,214 720,174 726,214" fill="url(#roofSlate)"/>
+    <polygon points="672,184 698,84 724,184" fill="url(#roofSlate)"/>
+    <line x1="698" y1="68" x2="698" y2="86" stroke="#B39053" stroke-width="2"/>
+    <circle cx="698" cy="70" r="2.8" fill="#B39053"/>
+    <rect x="692" y="198" width="12" height="26" rx="6" fill="#F2E0B5"/>
+    <rect x="687" y="232" width="8" height="18" rx="4" fill="#687581" opacity="0.78"/>
+    <rect x="701" y="232" width="8" height="18" rx="4" fill="#687581" opacity="0.78"/>
+    <rect x="691" y="274" width="14" height="28" rx="7" fill="#5D6A75" opacity="0.72"/>
+  </g>
+
+  <g>
+    <rect x="720" y="238" width="112" height="86" fill="url(#towerLight)"/>
+    <path d="M738,238 Q776,172 814,238 Z" fill="url(#roofSlate)"/>
+    <line x1="776" y1="168" x2="776" y2="196" stroke="#B39053" stroke-width="1.8"/>
+    <path d="M776,169 L792,174 L776,179 Z" fill="#C9AB70"/>
+    <rect x="734" y="246" width="84" height="6" fill="#D5C6AE"/>
+    <g fill="#6E7C88" opacity="0.74">
+      <rect x="732" y="264" width="10" height="28" rx="5"/>
+      <rect x="752" y="264" width="10" height="28" rx="5"/>
+      <rect x="772" y="264" width="10" height="28" rx="5"/>
+      <rect x="792" y="264" width="10" height="28" rx="5"/>
+      <rect x="812" y="264" width="10" height="28" rx="5"/>
+    </g>
+    <circle cx="776" cy="242" r="9.5" fill="#F2E2C2" stroke="#B39053" stroke-width="1.3"/>
+  </g>
+
+  <g>
+    <rect x="802" y="202" width="32" height="122" fill="url(#towerLight)"/>
+    <polygon points="798,204 818,128 838,204" fill="url(#roofSlate)"/>
+    <line x1="818" y1="115" x2="818" y2="130" stroke="#B39053" stroke-width="1.6"/>
+    <rect x="813" y="220" width="10" height="22" rx="5" fill="#F0DFBA"/>
+  </g>
+
+  <g>
+    <rect x="834" y="268" width="86" height="64" fill="url(#towerLight)"/>
+    <polygon points="834,268 878,244 920,268" fill="url(#roofSlate)"/>
+    <g fill="#6E7C88" opacity="0.68">
+      <rect x="846" y="284" width="9" height="20" rx="4.5"/>
+      <rect x="866" y="284" width="9" height="20" rx="4.5"/>
+      <rect x="886" y="284" width="9" height="20" rx="4.5"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="648" y="242" width="18" height="90" fill="url(#towerLight)"/>
+    <polygon points="645,244 657,196 669,244" fill="url(#roofSlate)"/>
+    <rect x="708" y="282" width="18" height="58" fill="url(#towerLight)"/>
+    <polygon points="705,284 717,248 729,284" fill="url(#roofSlate)"/>
+  </g>
+
+  <g fill="url(#foliage)" opacity="0.92">
+    <polygon points="560,368 571,334 582,368"/>
+    <polygon points="576,374 586,345 596,374"/>
+    <polygon points="738,342 748,312 758,342"/>
+    <polygon points="752,344 762,318 772,344"/>
+    <polygon points="828,348 840,314 852,348"/>
+    <polygon points="850,352 861,322 872,352"/>
+  </g>
+
+  <g fill="#FFFFFF" opacity="0.62" filter="url(#softBlur)">
+    <ellipse cx="480" cy="495" rx="145" ry="38"/>
+    <ellipse cx="705" cy="525" rx="165" ry="42"/>
+    <ellipse cx="320" cy="535" rx="135" ry="35"/>
+  </g>
+
+  <g fill="none" stroke="#7A7268" stroke-width="1.6" stroke-linecap="round" opacity="0.78">
+    <path d="M470,132 Q480,122 490,131 Q500,121 510,131"/>
+    <path d="M518,154 Q525,147 532,153 Q539,146 546,153"/>
+    <path d="M425,168 Q431,162 438,167 Q444,161 451,167"/>
+  </g>
+
+  <g fill="#B39053" opacity="0.88">
+    <path d="M565,122 L567,130 L575,132 L567,134 L565,142 L563,134 L555,132 L563,130 Z"/>
+    <path d="M842,162 L843.5,168 L849.5,169.5 L843.5,171 L842,177 L840.5,171 L834.5,169.5 L840.5,168 Z"/>
+    <circle cx="614" cy="116" r="2.2"/>
+    <circle cx="752" cy="138" r="1.8"/>
+    <circle cx="520" cy="212" r="2"/>
+  </g>
+
+  <path d="M168,595 Q225,526 295,518 L382,512 Q442,535 492,598 Z" fill="#BEB3A2"/>
+  <path d="M225,536 Q295,515 378,518 L435,550 L345,574 L240,564 Z" fill="#929574" opacity="0.72"/>
+
+  <g transform="translate(308,426)">
+    <path d="M20,24 Q8,48 -8,86 Q12,92 34,84 Q42,60 36,24 Z" fill="url(#cloakGrad)" stroke="#9C8F7C" stroke-width="1"/>
+    <path d="M22,38 L22,62 M15,47 L29,47" stroke="#B39053" stroke-width="1.4" opacity="0.9"/>
+    <path d="M22,20 L38,24 L42,68 L28,68 Z" fill="#4E463D"/>
+    <line x1="42" y1="12" x2="50" y2="88" stroke="#5A4F3E" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="42" cy="10" r="3.2" fill="#C9AB70"/>
+    <circle cx="30" cy="12" r="7.4" fill="#3F3831"/>
+    <path d="M24,14 Q30,2 38,14" fill="#6D624E"/>
+    <path d="M28,68 L25,94 M36,68 L41,94" stroke="#3F3831" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.9">
+    <path d="M0,452 Q52,438 118,468 Q162,488 212,482" fill="none" stroke="#7A6855" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M58,452 Q92,418 134,424" fill="none" stroke="#7A6855" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M126,472 Q158,505 198,522" fill="none" stroke="#7A6855" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse cx="76" cy="434" rx="12" ry="5" transform="rotate(-38 76 434)" fill="#7E8E69"/>
+    <ellipse cx="112" cy="442" rx="11" ry="4.5" transform="rotate(24 112 442)" fill="#8B9A77"/>
+    <ellipse cx="152" cy="470" rx="12" ry="4.8" transform="rotate(-18 152 470)" fill="#7B8B66"/>
+    <ellipse cx="176" cy="508" rx="11" ry="4.5" transform="rotate(28 176 508)" fill="#8B9A77"/>
+    <g>
+      <circle cx="134" cy="424" r="6.5" fill="#FFFDF8" stroke="#D8C9AE" stroke-width="0.8"/>
+      <circle cx="134" cy="424" r="2.2" fill="#B39053"/>
+      <circle cx="102" cy="416" r="5.5" fill="#FFFDF8" stroke="#D8C9AE" stroke-width="0.8"/>
+      <circle cx="102" cy="416" r="2" fill="#B39053"/>
+      <circle cx="182" cy="482" r="6" fill="#FFFDF8" stroke="#D8C9AE" stroke-width="0.8"/>
+      <circle cx="182" cy="482" r="2" fill="#B39053"/>
+      <circle cx="208" cy="482" r="5" fill="#FFFDF8" stroke="#D8C9AE" stroke-width="0.8"/>
+      <circle cx="208" cy="482" r="1.8" fill="#B39053"/>
+      <circle cx="198" cy="522" r="6.2" fill="#FFFDF8" stroke="#D8C9AE" stroke-width="0.8"/>
+      <circle cx="198" cy="522" r="2.1" fill="#B39053"/>
+    </g>
+  </g>
+
+  <rect width="920" height="620" fill="url(#mistLeft)" opacity="0.3"/>
+  <rect width="920" height="620" fill="url(#mistBottom)" opacity="0.62"/>
+</svg>

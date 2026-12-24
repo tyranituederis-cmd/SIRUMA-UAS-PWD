@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Ilustrasi Aula Utama Akademia">
+  <defs>
+    <linearGradient id="aSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EEE0"/>
+      <stop offset="52%" stop-color="#EFE1CC"/>
+      <stop offset="100%" stop-color="#E4D8C6"/>
+    </linearGradient>
+    <radialGradient id="aSun" cx="50%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#F4DCB5" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aBanner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A88248"/>
+      <stop offset="100%" stop-color="#7B5E31"/>
+    </linearGradient>
+    <linearGradient id="aRay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF6DF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFF6DF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#aSky)"/>
+  <ellipse cx="300" cy="118" rx="260" ry="185" fill="url(#aSun)"/>
+  <!-- Grand rose window at center vault -->
+  <g transform="translate(300,116)">
+    <circle cx="0" cy="0" r="64" fill="#FFFDF8" stroke="#C9AB70" stroke-width="4"/>
+    <circle cx="0" cy="0" r="46" fill="#F6E9D0" stroke="#B39053" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="14" fill="#FFFDF8" stroke="#B39053" stroke-width="1.8"/>
+    <g stroke="#C9AB70" stroke-width="1.5">
+      <line x1="0" y1="-64" x2="0" y2="64"/>
+      <line x1="-64" y1="0" x2="64" y2="0"/>
+      <line x1="-45" y1="-45" x2="45" y2="45"/>
+      <line x1="45" y1="-45" x2="-45" y2="45"/>
+    </g>
+  </g>
+  <!-- Sunlight pouring down onto grand stage -->
+  <polygon points="248,136 352,136 470,360 130,360" fill="url(#aRay)"/>
+  <!-- Vaulted classical arches framing both sides -->
+  <g fill="#F4EDE2" stroke="#D1C2AB" stroke-width="1.5">
+    <path d="M0,0 L168,0 L168,262 L116,262 L116,134 Q116,74 58,74 L0,74 Z"/>
+    <path d="M600,0 L432,0 L432,262 L484,262 L484,134 Q484,74 542,74 L600,74 Z"/>
+  </g>
+  <!-- Fluted ivory pillars -->
+  <g fill="#EDE4D5" stroke="#CFC0A8" stroke-width="1">
+    <rect x="132" y="64" width="32" height="198"/>
+    <rect x="182" y="96" width="22" height="166"/>
+    <rect x="436" y="64" width="32" height="198"/>
+    <rect x="396" y="96" width="22" height="166"/>
+  </g>
+  <!-- Ceremonial muted-gold banners -->
+  <g>
+    <path d="M138,76 L158,76 L158,196 L148,180 L138,196 Z" fill="url(#aBanner)" opacity="0.88"/>
+    <path d="M442,76 L462,76 L462,196 L452,180 L442,196 Z" fill="url(#aBanner)" opacity="0.88"/>
+    <circle cx="148" cy="112" r="4" fill="#F6E5BE"/>
+    <circle cx="452" cy="112" r="4" fill="#F6E5BE"/>
+  </g>
+  <!-- Grand marble floor & amphitheater steps -->
+  <rect x="0" y="256" width="600" height="104" fill="#E9E0D0"/>
+  <rect x="122" y="246" width="356" height="14" rx="2" fill="#F7F1E6" stroke="#D1C2AB"/>
+  <rect x="92" y="260" width="416" height="14" rx="2" fill="#EFE6D8" stroke="#D1C2AB"/>
+  <rect x="64" y="274" width="472" height="16" rx="2" fill="#E5DAC7" stroke="#CBBBA2"/>
+  <!-- Royal podium centered in golden rays -->
+  <g transform="translate(278,200)">
+    <rect x="8" y="14" width="28" height="34" rx="2" fill="#8C7350"/>
+    <rect x="2" y="10" width="40" height="8" rx="2" fill="#B39053"/>
+    <rect x="4" y="46" width="36" height="6" rx="1" fill="#6F593A"/>
+  </g>
+  <!-- Subtle arched rows / balustrade hints -->
+  <g fill="#6D624E" opacity="0.22">
+    <rect x="108" y="308" width="160" height="8" rx="4"/>
+    <rect x="332" y="308" width="160" height="8" rx="4"/>
+    <rect x="74" y="328" width="194" height="10" rx="5"/>
+    <rect x="332" y="328" width="194" height="10" rx="5"/>
+  </g>
+  <!-- Golden floating chandelier -->
+  <g stroke="#B39053" stroke-width="1.4" fill="none">
+    <line x1="300" y1="0" x2="300" y2="32"/>
+    <path d="M256,36 Q300,52 344,36"/>
+    <circle cx="262" cy="34" r="3" fill="#FFF3CF"/>
+    <circle cx="282" cy="40" r="3" fill="#FFF3CF"/>
+    <circle cx="300" cy="43" r="3.6" fill="#FFF3CF"/>
+    <circle cx="318" cy="40" r="3" fill="#FFF3CF"/>
+    <circle cx="338" cy="34" r="3" fill="#FFF3CF"/>
+  </g>
+  <!-- Tiny crown mark -->
+  <path d="M286,216 L289,208 L295,213 L300,205 L305,213 L311,208 L314,216 Z" fill="#C9AB70" opacity="0.88"/>
+</svg>

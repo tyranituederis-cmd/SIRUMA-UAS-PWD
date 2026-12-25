@@ -50,7 +50,7 @@ render_header('Beranda', 'beranda');
       </h1>
       <p class="hero-subtitle">Sistem Informasi Ruangan Mahasiswa. <br> Penjadwalan harmonis, peminjaman presisi, dan manajemen perubahan ruang kampus tanpa bentrok.</p>
       <div class="hero-buttons">
-        <a href="ajukan.php" class="btn btn-primary"><?= svg_icon('play', 14) ?> Ajukan Perubahan</a>
+        <a href="ajukan.php" class="btn btn-primary"><?= svg_icon('play', 14) ?> Ajukan Perubahan Jadwal</a>
         <a href="jadwal.php" class="btn btn-outline">Jelajahi Jadwal</a>
       </div>
     </div>
